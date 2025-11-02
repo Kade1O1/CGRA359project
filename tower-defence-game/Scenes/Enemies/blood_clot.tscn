@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://b0orx8txkdquj"]
+
+[ext_resource type="Texture2D" uid="uid://b8j82slhw2jva" path="res://Sprites/white_circle_sprite.png" id="1_ax28x"]
+[ext_resource type="Script" uid="uid://bssf8g47d1lre" path="res://Scripts/Enemies/blood_clot.gd" id="1_sx5cj"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sx5cj"]
+
+[node name="Blood Clot" type="CharacterBody2D"]
+script = ExtResource("1_sx5cj")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_ax28x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_sx5cj")

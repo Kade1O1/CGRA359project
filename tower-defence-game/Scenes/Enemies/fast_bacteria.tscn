@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://c5vtxqslqg7t0"]
+
+[ext_resource type="Script" uid="uid://dqj868207vsf0" path="res://Scripts/Enemies/FastBacteria.gd" id="1_tvpvo"]
+[ext_resource type="Texture2D" uid="uid://b8j82slhw2jva" path="res://Sprites/white_circle_sprite.png" id="2_2nc62"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0b7qp"]
+
+[node name="FastEnemy" type="CharacterBody2D"]
+script = ExtResource("1_tvpvo")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_2nc62")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_0b7qp")

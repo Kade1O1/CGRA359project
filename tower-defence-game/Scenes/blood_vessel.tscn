@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://tumfky6yocqi"]
+
+[ext_resource type="Script" uid="uid://b28evnquplpnh" path="res://Scripts/blood_vessel.gd" id="1_vpdv4"]
+[ext_resource type="Texture2D" uid="uid://bwcebb5bm6kek" path="res://Sprites/Blood_Vessels/bloodvessel_corner_tl.png" id="2_cx04f"]
+
+[node name="Blood Vessel" type="Node2D"]
+script = ExtResource("1_vpdv4")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_cx04f")

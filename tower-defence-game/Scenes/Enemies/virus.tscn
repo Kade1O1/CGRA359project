@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://br3ev8v5sjuwo"]
+
+[ext_resource type="Script" uid="uid://dn24v0diruhe4" path="res://Scripts/Enemies/virus.gd" id="1_ynraf"]
+[ext_resource type="Texture2D" uid="uid://b8j82slhw2jva" path="res://Sprites/white_circle_sprite.png" id="2_ahncc"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_24hpe"]
+
+[node name="Virus" type="CharacterBody2D"]
+script = ExtResource("1_ynraf")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_ahncc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_24hpe")

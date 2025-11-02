@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://c5e38bu15yn2o"]
+
+[ext_resource type="Script" uid="uid://b1ug3u8qxlsvw" path="res://Scripts/Towers/cell_projectile.gd" id="1_vy258"]
+[ext_resource type="Texture2D" uid="uid://b8j82slhw2jva" path="res://Sprites/white_circle_sprite.png" id="2_v8pva"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_s6tg3"]
+
+[node name="cellProjectile" type="Node2D"]
+script = ExtResource("1_vy258")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_v8pva")
+
+[node name="DetectionArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea"]
+shape = SubResource("CircleShape2D_s6tg3")

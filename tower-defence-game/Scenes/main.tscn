@@ -1,0 +1,108 @@
+[gd_scene load_steps=4 format=3 uid="uid://bk4q0qyqwx5k4"]
+
+[ext_resource type="Script" uid="uid://63uk3yg14ewm" path="res://Scripts/track.gd" id="1_8gbba"]
+[ext_resource type="Script" uid="uid://dx6td5y8blls0" path="res://Scripts/ui.gd" id="2_jjvhh"]
+[ext_resource type="Script" uid="uid://cqls378rysovc" path="res://Scripts/GameManager.gd" id="3_kry3j"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Track" type="Node2D" parent="."]
+script = ExtResource("1_8gbba")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="UI" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_jjvhh")
+
+[node name="TopBar" type="HBoxContainer" parent="CanvasLayer/UI"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 23.0
+grow_horizontal = 2
+
+[node name="HealthContainer" type="VBoxContainer" parent="CanvasLayer/UI/TopBar"]
+layout_mode = 2
+
+[node name="HealthLabel" type="Label" parent="CanvasLayer/UI/TopBar/HealthContainer"]
+layout_mode = 2
+
+[node name="DNAContainer" type="VBoxContainer" parent="CanvasLayer/UI/TopBar"]
+layout_mode = 2
+
+[node name="DNALabel" type="Label" parent="CanvasLayer/UI/TopBar/DNAContainer"]
+layout_mode = 2
+
+[node name="MoneyContainer" type="VBoxContainer" parent="CanvasLayer/UI/TopBar"]
+layout_mode = 2
+
+[node name="MoneyLabel" type="Label" parent="CanvasLayer/UI/TopBar/MoneyContainer"]
+layout_mode = 2
+
+[node name="WaveContainer" type="VBoxContainer" parent="CanvasLayer/UI/TopBar"]
+layout_mode = 2
+
+[node name="WaveLabel" type="Label" parent="CanvasLayer/UI/TopBar/WaveContainer"]
+layout_mode = 2
+
+[node name="GameControls" type="HBoxContainer" parent="CanvasLayer/UI/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="Pause" type="Button" parent="CanvasLayer/UI/TopBar/GameControls"]
+layout_mode = 2
+
+[node name="Speed" type="Button" parent="CanvasLayer/UI/TopBar/GameControls"]
+layout_mode = 2
+
+[node name="NextWave" type="Button" parent="CanvasLayer/UI/TopBar/GameControls"]
+layout_mode = 2
+
+[node name="TowerPanel" type="Panel" parent="CanvasLayer/UI"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+grow_horizontal = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/UI/TowerPanel"]
+layout_mode = 0
+offset_left = -147.0
+offset_top = 43.0
+offset_right = -107.0
+offset_bottom = 83.0
+
+[node name="MedicinePanel" type="Panel" parent="CanvasLayer/UI"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/UI/MedicinePanel"]
+layout_mode = 0
+offset_left = -147.0
+offset_top = 1.0
+offset_right = -107.0
+offset_bottom = 41.0
+
+[node name="Sell Button" type="Button" parent="CanvasLayer/UI"]
+layout_mode = 0
+offset_left = 1092.0
+offset_top = 609.0
+offset_right = 1127.0
+offset_bottom = 640.0
+scale = Vector2(1.5599955, 1.0399976)
+text = "Sell"
+
+[node name="GameManager" type="Node" parent="."]
+script = ExtResource("3_kry3j")

@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://bhjod16ma2gcc"]
+
+[ext_resource type="Script" uid="uid://digkjkc4k8dl0" path="res://Scripts/Towers/t_cell.gd" id="1_24gia"]
+[ext_resource type="Texture2D" uid="uid://lfwywl40hbtc" path="res://Sprites/towers/tcell_sprite.png" id="2_24gia"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_24gia"]
+
+[node name="T-Cell" type="Node2D"]
+script = ExtResource("1_24gia")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_24gia")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_24gia")
